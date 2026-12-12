@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3242-design-neighbor-sum-service](https://github.com/26hardiksharma/leetcode/tree/master/3242-design-neighbor-sum-service) |
 | [3508-implement-router](https://github.com/26hardiksharma/leetcode/tree/master/3508-implement-router) |
 | [3731-find-missing-elements](https://github.com/26hardiksharma/leetcode/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/26hardiksharma/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3885-design-event-manager](https://github.com/26hardiksharma/leetcode/tree/master/3885-design-event-manager) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/26hardiksharma/leetcode/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 ## Two Pointers
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/26hardiksharma/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/26hardiksharma/leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/26hardiksharma/leetcode/tree/master/3536-maximum-product-of-two-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/26hardiksharma/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/26hardiksharma/leetcode/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 ## Stack
 |  |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2500-delete-greatest-value-in-each-row](https://github.com/26hardiksharma/leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3536-maximum-product-of-two-digits](https://github.com/26hardiksharma/leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/26hardiksharma/leetcode/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/26hardiksharma/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Linked List
 |  |
 | ------- |
@@ -344,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/26hardiksharma/leetcode/tree/master/0011-container-with-most-water) |
 | [0605-can-place-flowers](https://github.com/26hardiksharma/leetcode/tree/master/0605-can-place-flowers) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/26hardiksharma/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Breadth-First Search
 |  |
 | ------- |
