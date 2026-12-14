@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/26hardiksharma/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/26hardiksharma/leetcode/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/26hardiksharma/leetcode/tree/master/0412-fizz-buzz) |
+| [0507-perfect-number](https://github.com/26hardiksharma/leetcode/tree/master/0507-perfect-number) |
 | [0728-self-dividing-numbers](https://github.com/26hardiksharma/leetcode/tree/master/0728-self-dividing-numbers) |
 | [1037-valid-boomerang](https://github.com/26hardiksharma/leetcode/tree/master/1037-valid-boomerang) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/26hardiksharma/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
